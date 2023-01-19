@@ -4,6 +4,9 @@ Al mijn micro interacties voor de fix-the-flow-ui-events opdracht
 ## Introductie
 Voor deze taak heb ik tien buttons geanimeerd met keyframes in css en gebruik gemaakt van javascript om de interactie te laten afspelen wanneer op een button geklikt wordt. Ik heb verschillende events gebruikt voor de knoppen.
 
+https://user-images.githubusercontent.com/112857487/213481523-48dc3497-cff2-421e-996c-4e84f19b5f2e.mp4
+
+
 ## 1
 ![Button1](https://user-images.githubusercontent.com/112857487/213477361-399daec3-9bb8-4423-87fc-457809acf958.jpg)
 
